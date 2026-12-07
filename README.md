@@ -37,8 +37,14 @@ I enjoy bridging hardware and software end-to-end—from analog signal condition
 
 - **[`homeserver-platform`](https://github.com/Jduroncortiz/homeserver-platform)** — *Self-Hosted Home Automation, SCADA & Greenhouse IoT Suite*  
   Local-first Raspberry Pi / Docker Compose platform (PHP 8, Node.js WebSocket hub, MariaDB with 32 SQL migrations, in-browser Arduino CLI firmware builder, and Wake-on-LAN daemon) driving 4 **ESP32/ESP8266** peripheral firmwares without external cloud dependency.
+- **[`jarvis-prototype`](https://github.com/Jduroncortiz/jarvis-prototype)** — *Bounded-Latency Local CPU Voice & Web AI Assistant*  
+  Privacy-preserving multi-user assistant running 100% locally on consumer CPU hardware (`llama.cpp` GGUF supervisor, Faster-Whisper STT + VAD, Piper neural TTS, and SSRF-hardened private SearXNG retrieval across 12 modular Docker Compose overlays).
 - **[`build4public`](https://github.com/Jduroncortiz/build4public)** — *Distributed Embedded Monitoring & Control System (KU Leuven)*  
   Multi-node hospital ICU room prototype combining an **ESP32-S3** central supervisory node (HTTP/WebSocket dashboard + I²C LCD) with **PIC18F57Q43** peripheral nodes for ECG/patient monitoring, environmental comfort control, and SPI RFID access control, plus SolidWorks 3D enclosures.
+- **[`HomeVoice`](https://github.com/Jduroncortiz/HomeVoice)** — *Offline Wake-Word Android Voice Client (Kotlin & Jetpack Compose)*  
+  Always-ready Android companion for HomeServer featuring on-device **Vosk** wake-word and smart-home grammar recognition, Bluetooth SCO speakerphone timing calibration, and automatic night-mode scheduling.
+- **[`Arduino_IR`](https://github.com/Jduroncortiz/Arduino_IR)** — *38 kHz Infrared Protocol Analyzer & HVAC Transmitter*  
+  Embedded C++ firmware suite for ESP32 and Arduino AVR capturing microsecond mark/space IR pulse envelopes and synthesizing deterministic 38 kHz carrier bursts over UART.
 - **[`simpleLibTado`](https://github.com/Jduroncortiz/simpleLibTado)** — *Python Tado Cloud OAuth2 & Telemetry Client*  
   Lightweight Python library & CLI scripts implementing Tado's OAuth2 Device Authorization Flow with automatic refresh-token rotation, indoor ambient sensing, weather queries, and historical daily reports—built to feed local self-hosted dashboards.
 - **[`Arduino-LabVIEW_LIFA-Base`](https://github.com/Jduroncortiz/Arduino-LabVIEW_LIFA-Base)** — *Arduino–LabVIEW Serial DAQ & Control Firmware*  
