@@ -1,16 +1,51 @@
-## Hi there 👋
+# Javier Durón Cortiz
 
-<!--
-**Jduroncortiz/Jduroncortiz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**MSc Electronics & ICT Engineering Technology — Chip Design** · **KU Leuven** (Belgium)  
+*Embedded Systems · Semiconductor & Electro-Optical Devices · Industrial Instrumentation · Mechatronics*
 
-Here are some ideas to get you started:
+[![Website & Portfolio](https://img.shields.io/badge/Portfolio-jduroncortiz.github.io-0f172a?style=flat-square&logo=googlechrome&logoColor=white)](https://jduroncortiz.github.io/)
+[![Online CV](https://img.shields.io/badge/CV-Online%20Resum%C3%A9-1e293b?style=flat-square&logo=readthedocs&logoColor=white)](https://jduroncortiz.github.io/cv.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-javierduron-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/javierduron/)
+[![Email](https://img.shields.io/badge/Email-jduroncortiz%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:jduroncortiz@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### About Me
+
+I am an Electronics & ICT Engineering MSc student at **KU Leuven** specializing in **Chip Design**, with particular interest in **photonics**, **semiconductor devices**, and **quantum hardware**.
+
+Before returning to academia full-time, I spent **~8 years in industrial R&D automation and experimental instrumentation** at **Veolia / SUEZ Water Technologies & Solutions** (following an industrial mechatronics internship at **General Electric**), where I designed, built, commissioned, and modernized custom laboratory test systems, data-acquisition (DAQ) architectures, and PLC/LabVIEW control platforms.
+
+I enjoy bridging hardware and software end-to-end—from analog signal conditioning and bare-metal **C/C++** firmware up to **LabVIEW** test benches, **self-hosted Linux/Docker IoT platforms**, and **AI-assisted engineering workflows** for rapid prototyping, testing, and verification.
+
+---
+
+### Engineering Focus & Technical Stack
+
+| Domain | Technologies & Tools |
+| :--- | :--- |
+| **Chip Design & Hardware** | Integrated circuit design, semiconductor & electro-optical devices, analog signal conditioning, PCB / HAT design, experimental validation |
+| **Embedded Systems** | Embedded **C / C++**, **ESP32 / ESP8266**, **PIC18** (MPLAB X / XC8), **AVR / Arduino**, SPI, I²C, UART, nRF24L01, WebSockets |
+| **Automation & Instrumentation** | **NI LabVIEW**, PLC & process control, custom DAQ architectures, sensor integration, root-cause diagnostics |
+| **Software & Self-Hosted IoT** | **Python**, Linux, **Raspberry Pi**, **Docker**, MariaDB / SQL, Java / Android (JNI), local-first home automation, Git / GitHub Actions |
+| **AI-Assisted Workflows** | Agentic coding & verification, automated testing pipelines, hardware/software documentation & data analysis |
+| **CAD & Mechatronics** | SolidWorks, FreeCAD, AutoCAD / NanoCAD, electromechanical enclosure & test-rig design |
+
+---
+
+### Selected Public Repositories
+
+- **[`build4public`](https://github.com/Jduroncortiz/build4public)** — *Distributed Embedded Monitoring & Control System (KU Leuven)*  
+  Multi-node hospital ICU room prototype combining an **ESP32-S3** central supervisory node (HTTP/WebSocket dashboard + I²C LCD) with **PIC18F57Q43** peripheral nodes for ECG/patient monitoring, environmental comfort control, and SPI RFID access control, plus SolidWorks 3D enclosures.
+- **[`simpleLibTado`](https://github.com/Jduroncortiz/simpleLibTado)** — *Python Tado Cloud OAuth2 & Telemetry Client*  
+  Lightweight Python library & CLI scripts implementing Tado's OAuth2 Device Authorization Flow with automatic refresh-token rotation, indoor ambient sensing, weather queries, and historical daily reports—built to feed local self-hosted dashboards.
+- **[`Arduino-LabVIEW_LIFA-Base`](https://github.com/Jduroncortiz/Arduino-LabVIEW_LIFA-Base)** — *Arduino–LabVIEW Serial DAQ & Control Firmware*  
+  Adapted LabVIEW Interface for Arduino (LIFA) firmware in C/C++ for rapid laboratory instrumentation, serial command framing, and continuous analog/digital data acquisition.
+- **[`ESP8266_Send-and-receive`](https://github.com/Jduroncortiz/ESP8266_Send-and-receive)** — *UART-to-Wi-Fi Remote Analog Datalogger*  
+  Two-node Arduino/ESP8266 C++ firmware pairing serial analog burst acquisition with an embedded HTTP server rendering live SVG waveform plots over Wi-Fi / mDNS.
+- **[`jduroncortiz.github.io`](https://github.com/Jduroncortiz/jduroncortiz.github.io)** — *Personal Portfolio & Online CV*  
+  Clean, print-ready engineering portfolio and curriculum vitae covering industrial instrumentation projects, academic research, and open-source work.
+
+---
+
+📍 *Leuven area, Belgium* · 🌐 **[jduroncortiz.github.io](https://jduroncortiz.github.io/)**
