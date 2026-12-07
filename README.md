@@ -35,6 +35,8 @@ I enjoy bridging hardware and software end-to-end—from analog signal condition
 
 ### Selected Public Repositories
 
+- **[`homeserver-platform`](https://github.com/Jduroncortiz/homeserver-platform)** — *Self-Hosted Home Automation, SCADA & Greenhouse IoT Suite*  
+  Local-first Raspberry Pi / Docker Compose platform (PHP 8, Node.js WebSocket hub, MariaDB with 32 SQL migrations, in-browser Arduino CLI firmware builder, and Wake-on-LAN daemon) driving 4 **ESP32/ESP8266** peripheral firmwares without external cloud dependency.
 - **[`build4public`](https://github.com/Jduroncortiz/build4public)** — *Distributed Embedded Monitoring & Control System (KU Leuven)*  
   Multi-node hospital ICU room prototype combining an **ESP32-S3** central supervisory node (HTTP/WebSocket dashboard + I²C LCD) with **PIC18F57Q43** peripheral nodes for ECG/patient monitoring, environmental comfort control, and SPI RFID access control, plus SolidWorks 3D enclosures.
 - **[`simpleLibTado`](https://github.com/Jduroncortiz/simpleLibTado)** — *Python Tado Cloud OAuth2 & Telemetry Client*  
