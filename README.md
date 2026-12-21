@@ -37,6 +37,8 @@ I enjoy bridging hardware and software end-to-end—from analog signal condition
 
 - **[`PEoC-VLJ/peoc-layout-toolkit`](https://github.com/PEoC-VLJ/peoc-layout-toolkit)** ([Academic Website](https://peoc-vlj.github.io/peoc-layout-toolkit-website/)) — *PEoC Extractor: KLayout Power-Transistor Extraction & Layout Optimization (KU Leuven)*  
   Distributed thin-sheet FEM resistance extraction, current-density / EM screening, and constrained equal-area Metal3 & multilayer layout optimization in **KLayout** (IHP SG13G2 & GF180MCU profiles, coupled PSP103/ngspice MOSFET analysis, and exploratory S542 measured-silicon comparison; `v0.5.0rc7.post1`).
+- **[`DSO2512G-Firmware`](https://github.com/Jduroncortiz/DSO2512G-Firmware)** — *DSO2512G Oscilloscope Reverse Engineering, Bare-Metal ARM9 Reconstruction & USB/PC Stack*  
+  Clean-room **Allwinner F1C100s (ARM926EJ-S)** standalone firmware reconstruction & USB CDC-ACM extension (`#WAV3,1` waveform export, non-modal live mode) with bit-exact **xPack GCC 14.2.1** builds, **ASan/UBSan** host verification, and deterministic patch tooling (developer preview, host-tested).
 - **[`homeserver-platform`](https://github.com/Jduroncortiz/homeserver-platform)** — *Self-Hosted Home Automation, SCADA & Greenhouse IoT Suite*  
   Local-first Raspberry Pi / Docker Compose platform (PHP 8, Node.js WebSocket hub, MariaDB with 32 SQL migrations, in-browser Arduino CLI firmware builder, and Wake-on-LAN daemon) driving 4 **ESP32/ESP8266** peripheral firmwares without external cloud dependency.
 - **[`jarvis-prototype`](https://github.com/Jduroncortiz/jarvis-prototype)** — *Bounded-Latency Local CPU Voice & Web AI Assistant*  
