@@ -24,7 +24,7 @@ I enjoy bridging hardware and software end-to-end—from analog signal condition
 
 | Domain | Technologies & Tools |
 | :--- | :--- |
-| **Chip Design & Hardware** | Integrated circuit design, semiconductor & electro-optical devices, analog signal conditioning, PCB / HAT design, experimental validation |
+| **Chip Design & Hardware** | Integrated circuit design, **KLayout / EDA layout extraction & optimization**, semiconductor & electro-optical devices, analog signal conditioning, PCB / HAT design, experimental validation |
 | **Embedded Systems** | Embedded **C / C++**, **ESP32 / ESP8266**, **PIC18** (MPLAB X / XC8), **AVR / Arduino**, SPI, I²C, UART, nRF24L01, WebSockets |
 | **Automation & Instrumentation** | **NI LabVIEW**, PLC & process control, custom DAQ architectures, sensor integration, root-cause diagnostics |
 | **Software & Self-Hosted IoT** | **Python**, Linux, **Raspberry Pi**, **Docker**, MariaDB / SQL, Java / Android (JNI), local-first home automation, Git / GitHub Actions |
@@ -35,6 +35,8 @@ I enjoy bridging hardware and software end-to-end—from analog signal condition
 
 ### Selected Public Repositories
 
+- **[`PEoC-VLJ/peoc-layout-toolkit`](https://github.com/PEoC-VLJ/peoc-layout-toolkit)** ([Academic Website](https://peoc-vlj.github.io/peoc-layout-toolkit-website/)) — *PEoC Extractor: KLayout Power-Transistor Extraction & Layout Optimization (KU Leuven)*  
+  Distributed thin-sheet FEM resistance extraction, current-density / EM screening, and constrained equal-area Metal3 & multilayer layout optimization in **KLayout** (IHP SG13G2 & GF180MCU profiles, coupled PSP103/ngspice MOSFET analysis, and exploratory S542 measured-silicon comparison; `v0.5.0rc7.post1`).
 - **[`homeserver-platform`](https://github.com/Jduroncortiz/homeserver-platform)** — *Self-Hosted Home Automation, SCADA & Greenhouse IoT Suite*  
   Local-first Raspberry Pi / Docker Compose platform (PHP 8, Node.js WebSocket hub, MariaDB with 32 SQL migrations, in-browser Arduino CLI firmware builder, and Wake-on-LAN daemon) driving 4 **ESP32/ESP8266** peripheral firmwares without external cloud dependency.
 - **[`jarvis-prototype`](https://github.com/Jduroncortiz/jarvis-prototype)** — *Bounded-Latency Local CPU Voice & Web AI Assistant*  
